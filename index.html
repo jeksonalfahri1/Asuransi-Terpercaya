@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AsuransiProteksi | Solusi Asuransi Terpercaya</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #1e2a3e;
+      line-height: 1.4;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / nav */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #0B3B5F, #1B7F79);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo span {
+      color: #1B7F79;
+      background: none;
+      -webkit-background-clip: unset;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2c3e50;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #1B7F79;
+    }
+    .btn-outline {
+      border: 2px solid #1B7F79;
+      background: transparent;
+      padding: 8px 20px;
+      border-radius: 40px;
+      font-weight: 700;
+      color: #1B7F79;
+      transition: 0.2s;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-outline:hover {
+      background: #1B7F79;
+      color: white;
+    }
+    .btn-primary {
+      background: #0B3B5F;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-primary:hover {
+      background: #1B7F79;
+      transform: translateY(-2px);
+    }
+
+    /* hero section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 40px 0 60px;
+    }
+    .hero-left {
+      flex: 1.2;
+    }
+    .hero-badge {
+      background: #EFF7F6;
+      color: #1B7F79;
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+    }
+    .hero-left h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: #0B3B5F;
+    }
+    .hero-left p {
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 32px;
+      max-width: 550px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 20px;
+    }
+    .stat-item h3 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #1B7F79;
+    }
+    .hero-right {
+      flex: 1;
+      background: #F4F9FC;
+      border-radius: 48px;
+      padding: 20px;
+      text-align: center;
+    }
+    .hero-right img {
+      max-width: 100%;
+      border-radius: 32px;
+    }
+    .placeholder-icon {
+      font-size: 8rem;
+      color: #cbd5e1;
+    }
+
+    /* feature grid style (mirip gaya VOLTPURE) */
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #0B3B5F;
+    }
+    .section-sub {
+      text-align: center;
+      color: #4a627a;
+      max-width: 700px;
+      margin: 0 auto 48px auto;
+      font-size: 1.1rem;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin: 40px 0 60px;
+    }
+    .feature-card {
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 28px 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+      transition: 0.25s ease;
+      border: 1px solid #eef2f6;
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px rgba(27,127,121,0.1);
+      border-color: #cdece8;
+    }
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #1B7F79;
+      margin-bottom: 20px;
+    }
+    .feature-card h3 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #0B3B5F;
+    }
+    .feature-card p {
+      color: #3e5a6b;
+      line-height: 1.5;
+    }
+
+    /* produk asuransi spesifik (mirip cards) */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      margin: 40px 0 60px;
+    }
+    .product-item {
+      background: #F9FDFC;
+      border-radius: 28px;
+      padding: 24px;
+      text-align: center;
+      transition: all 0.2s;
+      border-bottom: 4px solid #1B7F79;
+      cursor: pointer;
+    }
+    .product-item i {
+      font-size: 2.8rem;
+      color: #0B3B5F;
+      margin-bottom: 16px;
+    }
+    .product-item h4 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .product-item p {
+      color: #4a627a;
+      margin-bottom: 20px;
+    }
+    .badge-produk {
+      background: #e0f0ee;
+      padding: 6px 12px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(125deg, #0B3B5F 0%, #166b64 100%);
+      border-radius: 48px;
+      padding: 64px 40px;
+      text-align: center;
+      margin: 60px 0;
+      color: white;
+    }
+    .cta-section h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    .cta-section p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 28px;
+      opacity: 0.9;
+    }
+    .btn-light {
+      background: white;
+      color: #0B3B5F;
+      border: none;
+      padding: 14px 36px;
+      border-radius: 60px;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-light:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    /* WhatsApp floating button */
+    .wa-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 60px;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      z-index: 1000;
+      text-decoration: none;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+    .wa-float i {
+      font-size: 1.6rem;
+    }
+    .wa-float:hover {
+      transform: scale(1.05);
+      background-color: #20b859;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+    }
+
+    /* footer */
+    footer {
+      background: #f8fafc;
+      padding: 48px 0 24px;
+      border-top: 1px solid #e2edf2;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      color: #0B3B5F;
+    }
+    .footer-col p, .footer-col a {
+      color: #4a627a;
+      text-decoration: none;
+      line-height: 1.8;
+    }
+    .social-icons i {
+      font-size: 1.4rem;
+      margin-right: 16px;
+      color: #1B7F79;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 24px;
+      border-top: 1px solid #e2edf2;
+      color: #6c86a0;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .hero-left h1 {
+        font-size: 2.2rem;
+      }
+      .section-title {
+        font-size: 1.8rem;
+      }
+      .wa-float {
+        padding: 10px 18px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 0.85rem;
+      }
+      .wa-float span {
+        display: none;
+      }
+      .wa-float i {
+        font-size: 1.8rem;
+        margin: 0;
+      }
+    }
+    button, .btn-outline, .btn-primary, .btn-light {
+      cursor: pointer;
+      font-family: inherit;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- navbar -->
+  <div class="navbar">
+    <div class="logo">ASURANSI<span>PROTEKSI</span></div>
+    <ul class="nav-links">
+      <li><a href="#asuransi">Produk</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <a href="https://wa.me/6285727925753?text=Halo%20saya%20tertarik%20dengan%20asuransi%20proteksi%2C%20mohon%20infonya" target="_blank" class="btn-primary" id="ctaNavBtn"><i class="fab fa-whatsapp"></i> Hubungi Kami</a>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge"><i class="fas fa-shield-alt"></i> Proteksi Terpercaya Sejak 2012</div>
+      <h1>Perlindungan Finansial <br> untuk Aset & Masa Depan Anda</h1>
+      <p>Asuransi kontrakan, bangunan, cargo, kendaraan, dan jiwa dengan layanan cepat, klaim mudah, dan manfaat optimal. </p>
+      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+        <a href="https://wa.me/6285727925753?text=Halo%20saya%20ingin%20konsultasi%20gratis%20asuransi" target="_blank" class="btn-primary" id="heroCta"><i class="fab fa-whatsapp"></i> Konsultasi Gratis</a>
+        <a href="#asuransi" class="btn-outline" id="productCtaBtn">Lihat Semua Produk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><h3>5000+</h3><p>Nasabah Aktif</p></div>
+        <div class="stat-item"><h3>Rp 2T+</h3><p>Klaim Dibayar</p></div>
+        <div class="stat-item"><h3>99%</h3><p>Kepuasan Klien</p></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <i class="fas fa-building-shield placeholder-icon" style="font-size: 7rem; color: #1B7F79;"></i>
+      <h3 style="margin-top: 16px; color:#0B3B5F;">Proteksi Total</h3>
+      <p style="margin-top: 8px;">Dari rumah kontrakan hingga armada bisnis</p>
+    </div>
+  </div>
+
+  <!-- section keunggulan (mirip gaya VOLTPURE) -->
+  <div id="keunggulan">
+    <div class="section-title">Mengapa Memilih Asuransi Proteksi?</div>
+    <div class="section-sub">Layanan yang mengutamakan ketenangan, transparansi, dan kemudahan klaim.</div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+        <h3>Proteksi Tanpa Beban</h3>
+        <p>Premi kompetitif, tanpa biaya tersembunyi. Fleksibilitas pembayaran sesuai kebutuhan Anda.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <h3>Klaim Cepat & Mudah</h3>
+        <p>Proses klaim digital, tim profesional siap membantu 24/7. Klaim disetujui hingga 2x lebih cepat.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Manfaat Optimal</h3>
+        <p>Desain polis yang memberikan nilai proteksi maksimal untuk aset berharga Anda.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-moon"></i></div>
+        <h3>Tenang 24/7</h3>
+        <p>Layanan darurat dan bantuan hukum tersedia kapan saja. Tidur nyenyak tanpa khawatir risiko.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+        <h3>Ramah Nasabah</h3>
+        <p>Dokumen polis sederhana, tanpa jargon rumit. Kami dampingi dari awal hingga klaim.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-recycle"></i></div>
+        <h3>Eco-Digital</h3>
+        <p>Polis elektronik, kurangi penggunaan kertas. Dukung lingkungan dengan layanan modern.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Produk Asuransi spesifik: kontrakan, bangunan, cargo, kendaraan, jiwa -->
+  <div id="asuransi">
+    <div class="section-title">Produk Unggulan</div>
+    <div class="section-sub">Lindungi setiap aspek kehidupan dan bisnis Anda dengan solusi asuransi terbaik.</div>
+    <div class="products-grid">
+      <div class="product-item" data-product="Asuransi Kontrakan">
+        <i class="fas fa-home"></i>
+        <h4>Asuransi Kontrakan</h4>
+        <p>Proteksi properti sewa dari kebakaran, banjir, & risiko hukum. Tenang sebagai pemilik atau penghuni.</p>
+        <span class="badge-produk">Mulai Rp 50rb/bulan</span>
+      </div>
+      <div class="product-item" data-product="Asuransi Bangunan">
+        <i class="fas fa-building"></i>
+        <h4>Asuransi Bangunan</h4>
+        <p>Perlindungan menyeluruh untuk rumah tinggal, ruko, gudang. Gempa, kebakaran, dan risiko struktural.</p>
+        <span class="badge-produk">Proteksi hingga Milyaran</span>
+      </div>
+      <div class="product-item" data-product="Asuransi Cargo">
+        <i class="fas fa-shipping-fast"></i>
+        <h4>Asuransi Cargo</h4>
+        <p>Lindungi pengiriman barang domestik & internasional dari kerusakan, pencurian, atau kecelakaan.</p>
+        <span class="badge-produk">All Risk Coverage</span>
+      </div>
+      <div class="product-item" data-product="Asuransi Kendaraan">
+        <i class="fas fa-car"></i>
+        <h4>Asuransi Kendaraan</h4>
+        <p>Mobil & motor, perlindungan total loss, kecelakaan, dan pihak ketiga. Bantuan derek 24 jam.</p>
+        <span class="badge-produk">+ Free Towing</span>
+      </div>
+      <div class="product-item" data-product="Asuransi Jiwa">
+        <i class="fas fa-heartbeat"></i>
+        <h4>Asuransi Jiwa</h4>
+        <p>Perlindungan finansial untuk keluarga, investasi & manfaat kesehatan. Masa depan lebih terencana.</p>
+        <span class="badge-produk">Premi Fleksibel</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- tambahan: nilai lebih layanan bank asuransi -->
+  <div style="background: #F0F6F5; border-radius: 40px; padding: 48px 32px; margin: 40px 0;">
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between;">
+      <div style="flex:1">
+        <h2 style="font-size: 1.8rem; font-weight:800; color:#0B3B5F;"><i class="fas fa-university"></i> Terintegrasi dengan Bank Mitra</h2>
+        <p style="margin: 20px 0; font-size:1rem; color:#2c3e50">Kami bekerja sama dengan bank terkemuka untuk kemudahan autodebet, pembayaran premi cicilan 0%, serta perlindungan kredit pemilikan rumah & kendaraan. Solusi bank-asuransi yang seamless.</p>
+        <ul style="list-style: none;">
+          <li><i class="fas fa-check-circle" style="color:#1B7F79;"></i> Premi via virtual account & kartu kredit</li>
+          <li><i class="fas fa-check-circle" style="color:#1B7F79;"></i> Diskon bundling asuransi jiwa + bangunan</li>
+          <li><i class="fas fa-check-circle" style="color:#1B7F79;"></i> Cashback promo untuk nasabah prioritas</li>
+        </ul>
+      </div>
+      <div style="flex:0.8; text-align:center;">
+        <i class="fas fa-handshake" style="font-size: 5rem; color:#1B7F79;"></i>
+        <p style="font-weight: bold; margin-top: 16px;">Mitra Resmi OJK</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA section -->
+  <div class="cta-section">
+    <h2>Dapatkan Polis Sesuai Kebutuhan Anda</h2>
+    <p>Konsultasi gratis dengan agen asuransi profesional kami. Bandingkan produk, simulasi premi, dan pilih proteksi terbaik.</p>
+    <a href="https://wa.me/6285727925753?text=Halo%20saya%20ingin%20konsultasi%20asuransi%20sekarang" target="_blank" class="btn-light" id="consultCta"><i class="fab fa-whatsapp"></i> Hubungi Agen Sekarang →</a>
+  </div>
+
+  <!-- testimoni sederhana -->
+  <div style="margin: 40px 0 20px;">
+    <div class="section-title">Dipercaya Ribuan Nasabah</div>
+    <div class="section-sub">Pengalaman nyata perlindungan tanpa ribet.</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center;">
+      <div style="background:#fff; border-radius: 24px; padding: 24px; max-width: 320px; box-shadow: 0 8px 20px rgba(0,0,0,0.02); border:1px solid #eef2f6">
+        <i class="fas fa-quote-left" style="color:#1B7F79; opacity:0.6"></i>
+        <p style="margin: 12px 0;">"Klaim asuransi bangunan pascagempa sangat cepat. Prosesnya transparan, dana cair dalam 5 hari kerja. Sangat direkomendasikan!"</p>
+        <h4>- Ibu Rina, Pemilik Rumah</h4>
+      </div>
+      <div style="background:#fff; border-radius: 24px; padding: 24px; max-width: 320px; box-shadow: 0 8px 20px rgba(0,0,0,0.02); border:1px solid #eef2f6">
+        <i class="fas fa-quote-left" style="color:#1B7F79; opacity:0.6"></i>
+        <p style="margin: 12px 0;">"Paket asuransi kendaraan + jiwa memberikan ketenangan saat mudik. Layanan darurat tanggap, fitur towing 24 jam sangat membantu."</p>
+        <h4>- Bapak Andi, Nasabah Prioritas</h4>
+      </div>
+      <div style="background:#fff; border-radius: 24px; padding: 24px; max-width: 320px; box-shadow: 0 8px 20px rgba(0,0,0,0.02); border:1px solid #eef2f6">
+        <i class="fas fa-quote-left" style="color:#1B7F79; opacity:0.6"></i>
+        <p style="margin: 12px 0;">"Asuransi cargo untuk ekspor produk UMKM. Klaim kerusakan kiriman disetujui tanpa prosedur berbelit. Tim support sangat solutif."</p>
+        <h4>- Bu Sari, Pebisnis Ekspor</h4>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer id="kontak">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>AsuransiProteksi</h4>
+        <p>Perlindungan Finansial Terintegrasi<br>Kantor Pusat: Jakarta Selatan<br>Telp: 021-5086-8800</p>
+        <p><i class="fab fa-whatsapp" style="color:#25D366;"></i> WA: 0857-2792-5753</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produk</h4>
+        <p>Asuransi Kontrakan<br>Asuransi Bangunan<br>Asuransi Cargo<br>Asuransi Kendaraan<br>Asuransi Jiwa</p>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <p>Klaim Online<br>Bantuan 24 Jam<br>Simulasi Premi<br>Agen Mitra</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ikuti Kami</h4>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-whatsapp" onclick="window.open('https://wa.me/6285727925753?text=Halo%20saya%20dari%20website%20asuransi','_blank')"></i>
+          <i class="fab fa-linkedin"></i>
+        </div>
+        <p style="margin-top: 12px;">Email: halo@asuransiproteksi.co.id</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 AsuransiProteksi (Terdaftar & Diawasi OJK) | Seluruh hak cipta dilindungi | Inovasi Bank Asuransi Terpercaya
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/6285727925753?text=Halo%20saya%20tertarik%20dengan%20asuransi%20proteksi%2C%20mohon%20infonya" target="_blank" class="wa-float">
+  <i class="fab fa-whatsapp"></i>
+  <span>Chat WhatsApp</span>
+</a>
+
+<script>
+  // Smooth scroll untuk link navigasi
+  const navLinks = document.querySelectorAll('.nav-links a');
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href').substring(1);
+      const targetEl = document.getElementById(targetId);
+      if(targetEl) {
+        targetEl.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Tombol "Lihat Semua Produk" smooth scroll
+  const productCta = document.getElementById('productCtaBtn');
+  if(productCta) {
+    productCta.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('asuransi').scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+
+  // Produk cards: klik langsung tanya via WA dengan pesan otomatis sesuai produk
+  const productItems = document.querySelectorAll('.product-item');
+  productItems.forEach((item) => {
+    item.addEventListener('click', () => {
+      const productName = item.getAttribute('data-product') || item.querySelector('h4')?.innerText || 'Asuransi';
+      const waMessage = `Halo%20saya%20tertarik%20dengan%20${encodeURIComponent(productName)}.%20Mohon%20info%20lebih%20lanjut%20dan%20simulasi%20preminya.`;
+      window.open(`https://wa.me/6285727925753?text=${waMessage}`, '_blank');
+    });
+  });
+</script>
+</body>
+</html>
